@@ -21,8 +21,7 @@ a{color:#335446}a:hover{color:#1f3a2e}
 input::placeholder{color:#7d8b82}
 input:focus{outline:2px solid #C8623A;outline-offset:1px}
 .lead-btn:hover{background:#a94f2c}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px}
-@media (max-width:860px){.hero{grid-template-columns:minmax(0,1fr);gap:24px}.hero-photo{order:-1}.hero-photo img{aspect-ratio:4/3;height:auto}}
+@media (max-width:700px){.hs-img{height:520px!important;bottom:auto!important;object-position:50% 72%!important}.hs-ov{height:520px;bottom:auto!important;background:linear-gradient(180deg,rgba(36,57,47,0) 35%,rgba(36,57,47,.85) 85%,#24392F 100%)!important}.hs-in{padding-top:330px!important}}
 </style>
 </head>
 <body>
@@ -41,15 +40,16 @@ input:focus{outline:2px solid #C8623A;outline-offset:1px}
 </header>
 
 <!-- hero -->
-<section style="background:#ECE9DE">
-<div class="hero" style="max-width:1240px;margin:0 auto;padding:28px 20px 56px">
-<div style="min-width:0;display:flex;flex-direction:column;justify-content:center;gap:22px">
-<div>
-<div style="display:inline-block;background:#C8623A;color:#fff;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:1px;font-size:15px;padding:7px 16px;border-radius:34px;margin-bottom:18px">-20% на раннє бронювання</div>
-<h1 style="margin:0 0 14px;font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;font-size:clamp(40px,5.2vw,68px);line-height:1.02;color:#335446">свій будинок<br>у лісі на зиму</h1>
-<p style="margin:0;max-width:520px;font-size:18px;color:#46594f">Довгострокова оренда автономних будинків Hutir та family house. 40 хвилин від центру Києва, ліс і затока Дніпра поруч.</p>
+<section class="hs" style="position:relative;min-height:720px;overflow:hidden;display:flex;align-items:flex-end;background:#24392F">
+<picture><source media="(max-width: 700px)" srcset="img/fh-snow-tall.jpg"><img src="img/fh-snow-wide.jpg" class="hs-img" alt="Будинок у засніженому сосновому лісі, біля нього крісла навколо вогнища" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%"></picture>
+<div class="hs-ov" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,35,28,.7) 0%,rgba(20,35,28,.35) 45%,rgba(20,35,28,0) 70%),linear-gradient(180deg,rgba(20,35,28,0) 55%,rgba(20,35,28,.35) 100%)"></div>
+<div class="hs-in" style="position:relative;max-width:1240px;width:100%;margin:0 auto;padding:120px 20px 56px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 520px;min-width:0;color:#F4F1E6">
+<div style="display:inline-block;background:#C8623A;color:#fff;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:1px;font-size:15px;padding:7px 16px;border-radius:34px;margin-bottom:22px">-20% на раннє бронювання</div>
+<h1 style="margin:0 0 20px;font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;font-size:clamp(40px,6vw,76px);line-height:1.02;text-shadow:0 2px 24px rgba(0,0,0,.25)">свій будинок<br>у лісі на зиму</h1>
+<p style="margin:0;max-width:560px;font-size:19px;color:#EFEBDD;text-shadow:0 1px 12px rgba(0,0,0,.3)">Довгострокова оренда автономних будинків Hutir та family house. 40 хвилин від центру Києва, ліс і затока Дніпра поруч.</p>
 </div>
-<div id="form" style="max-width:480px;width:100%;background:#F6F4EC;border-radius:24px;padding:30px 28px;box-shadow:0 12px 40px rgba(31,58,46,.14)">
+<div id="form" style="flex:0 1 400px;min-width:0;background:#ECE9DE;border-radius:24px;padding:30px 28px;box-shadow:0 20px 60px rgba(0,0,0,.25)">
 <div id="thanks" hidden>
 <div style="text-align:center;padding:30px 0">
 <div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:28px;margin-bottom:10px">дякуємо!</div>
@@ -75,10 +75,6 @@ input:focus{outline:2px solid #C8623A;outline-offset:1px}
 </div>
 </form>
 </div>
-</div>
-</div>
-<div class="hero-photo" style="min-width:0">
-<img src="img/fh-snow-tall.jpg" alt="Будинок у засніженому сосновому лісі, біля нього крісла навколо вогнища" style="width:100%;height:100%;object-fit:cover;object-position:50% 70%;border-radius:24px;display:block">
 </div>
 </div>
 </section>
@@ -147,7 +143,7 @@ input:focus{outline:2px solid #C8623A;outline-offset:1px}
 <p style="margin:0 0 34px;max-width:640px">В обох обладнана кухня і дві спальні. Можна з собакою.</p>
 <div style="display:flex;flex-wrap:wrap;gap:24px">
 <article style="flex:1 1 440px;min-width:0;background:#F6F4EC;border-radius:24px;overflow:hidden">
-<img src="img/hutir-snow.jpg" alt="Будинок Hutir взимку" style="width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;object-position:50% 0%;display:block">
+<img src="img/hutir-render.jpg" alt="Будинки Hutir серед сосен" style="width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;object-position:55% 50%;display:block">
 <div style="padding:26px 28px 30px">
 <div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:32px;margin-bottom:6px">Hutir</div>
 <div style="font-weight:700;margin-bottom:10px;color:#C8623A">дачні таунхауси, до 4 гостей</div>
