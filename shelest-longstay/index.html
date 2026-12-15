@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHELEST - будинок у лісі в довгострокову оренду</title>
+<meta name="description" content="Довгострокова оренда автономних будинків Hutir та family house за 40 хвилин від центру Києва. -20% на раннє бронювання.">
+<meta property="og:title" content="SHELEST - свій будинок у лісі на зиму">
+<meta property="og:description" content="Автономні будинки Hutir та family house у довгострокову оренду, 40 хвилин від Києва.">
+<meta property="og:image" content="img/hutir-ext.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+
+body{margin:0;background:#ECE9DE}
+a{color:#335446}a:hover{color:#1f3a2e}
+input::placeholder{color:#7d8b82}
+input:focus{outline:2px solid #C8623A;outline-offset:1px}
+.lead-btn:hover{background:#a94f2c}
+</style>
+
+</head>
+<body>
+
+<div style="background:#ECE9DE;color:#335446;font-family:Manrope,Arial,sans-serif;font-size:17px;line-height:1.55">
+
+<!-- header -->
+<header style="position:sticky;top:0;z-index:5;background:rgba(236,233,222,.94);border-bottom:1px solid #d6d1c1">
+<div style="max-width:1240px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+<div style="font-family:Oswald,sans-serif;font-size:28px;letter-spacing:3px;font-weight:500">SHELEST</div>
+<div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
+<a href="tel:+380739344250" style="text-decoration:none;font-weight:700;font-size:15px">+38 (073) 934 42 50</a>
+<a href="#form" style="background:#335446;color:#ECE9DE;text-decoration:none;font-family:Oswald,sans-serif;text-transform:uppercase;font-size:15px;letter-spacing:1px;padding:11px 22px;border-radius:34px">залишити заявку</a>
+</div>
+</div>
+</header>
+
+<!-- hero -->
+<section style="position:relative;min-height:720px;overflow:hidden;display:flex;align-items:flex-end">
+<img src="img/hutir-ext.jpg" alt="Будинки Hutir серед сосен" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,35,28,.15) 0%,rgba(20,35,28,.55) 55%,rgba(20,35,28,.85) 100%)"></div>
+<div style="position:relative;max-width:1240px;width:100%;margin:0 auto;padding:120px 20px 56px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 520px;min-width:0;color:#F4F1E6">
+<div style="display:inline-block;background:#C8623A;color:#fff;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:1px;font-size:15px;padding:7px 16px;border-radius:34px;margin-bottom:22px">-20% на раннє бронювання</div>
+<h1 style="margin:0 0 20px;font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;font-size:clamp(40px,6vw,76px);line-height:1.02">свій будинок<br>у лісі на зиму</h1>
+<p style="margin:0;max-width:560px;font-size:19px;color:#E8E4D6">Довгострокова оренда автономних будинків Hutir та family house. 40 хвилин від центру Києва, ліс і затока Дніпра поруч.</p>
+</div>
+<div id="form" style="flex:0 1 400px;min-width:0;background:#ECE9DE;border-radius:24px;padding:30px 28px;box-shadow:0 20px 60px rgba(0,0,0,.25)">
+<div id="thanks" hidden>
+<div style="text-align:center;padding:30px 0">
+<div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:28px;margin-bottom:10px">дякуємо!</div>
+<p style="margin:0">Менеджер зв'яжеться з вами, розповість про тарифи і вільні будинки.</p>
+</div>
+</div>
+<div id="formbox">
+<div style="display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:#C8623A;margin-bottom:10px"><span style="width:8px;height:8px;border-radius:50%;background:#C8623A"></span>кількість будинків обмежена</div>
+<div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:26px;line-height:1.1;margin-bottom:8px">дізнатися тарифи і вільні дати</div>
+<p style="margin:0 0 20px;font-size:15px;color:#55695f">Залиште контакти, і менеджер підбере будинок під ваш термін.</p>
+<form id="lead" style="display:flex;flex-direction:column;gap:12px">
+<label style="display:flex;flex-direction:column;gap:5px;font-size:14px;font-weight:700">Ім'я
+<input type="text" placeholder="Як до вас звертатися" name="name" required autocomplete="name" style="font:inherit;font-weight:400;font-size:16px;padding:14px 16px;border-radius:14px;border:1px solid #c9c3b0;background:#fff;color:#335446">
+</label>
+<label style="display:flex;flex-direction:column;gap:5px;font-size:14px;font-weight:700">Телефон
+<input type="tel" placeholder="+380" name="phone" required autocomplete="tel" inputmode="tel" style="font:inherit;font-weight:400;font-size:16px;padding:14px 16px;border-radius:14px;border:1px solid #c9c3b0;background:#fff;color:#335446">
+</label>
+<button type="submit" class="lead-btn" style="margin-top:6px;border:0;cursor:pointer;background:#C8623A;color:#fff;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:1px;font-size:18px;padding:16px;border-radius:34px">отримати тарифи</button>
+<div style="font-size:12.5px;color:#66766d;text-align:center">Натискаючи кнопку, ви погоджуєтесь на обробку даних</div>
+<div style="display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;border-top:1px solid #d6d1c1;padding-top:12px">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#335446" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 3-20 8 7 3 3 7z"></path><path d="m9 14 13-11"></path></svg>
+<span>Зручніше в месенджері? <a href="https://t.me/Shelest_Service_bot" style="font-weight:700">Напишіть у Telegram</a></span>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<!-- autonomy -->
+<section style="background:#335446;color:#ECE9DE">
+<div style="max-width:1240px;margin:0 auto;padding:56px 20px">
+<h2 style="margin:0 0 30px;font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;font-size:clamp(30px,3.6vw,44px);line-height:1.05">усе для спокійної зими, навіть без світла в місті</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px">
+
+<div style="border:1px solid rgba(236,233,222,.28);border-radius:16px;padding:14px 18px;display:flex;gap:14px;align-items:flex-start">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F0B98F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><path d="M13 2 4 14h7l-1 8 9-12h-7z"></path></svg>
+<div style="min-width:0">
+<div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:18px;line-height:1.2;margin-bottom:3px;color:#F0B98F">резервне живлення</div>
+<div style="font-size:14.5px;line-height:1.45;color:#d5d9cf">Будинки автономні і підключені до резервного живлення</div>
+</div>
+</div>
+
+<div style="border:1px solid rgba(236,233,222,.28);border-radius:16px;padding:14px 18px;display:flex;gap:14px;align-items:flex-start">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F0B98F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><path d="M12 2c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"></path></svg>
+<div style="min-width:0">
+<div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:18px;line-height:1.2;margin-bottom:3px;color:#F0B98F">тепло і гаряча вода</div>
+<div style="font-size:14.5px;line-height:1.45;color:#d5d9cf">Опалення і гаряча вода в кожному будинку</div>
+</div>
+</div>
+
+<div style="border:1px solid rgba(236,233,222,.28);border-radius:16px;padding:14px 18px;display:flex;gap:14px;align-items:flex-start">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F0B98F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0M12 19h.01"></path></svg>
+<div style="min-width:0">
+<div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:18px;line-height:1.2;margin-bottom:3px;color:#F0B98F">стабільний інтернет</div>
+<div style="font-size:14.5px;line-height:1.45;color:#d5d9cf">Можна спокійно працювати і вчитися онлайн</div>
+</div>
+</div>
+
+<div style="border:1px solid rgba(236,233,222,.28);border-radius:16px;padding:14px 18px;display:flex;gap:14px;align-items:flex-start">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F0B98F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><path d="M12 2 4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5z"></path></svg>
+<div style="min-width:0">
+<div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:18px;line-height:1.2;margin-bottom:3px;color:#F0B98F">підземне укриття</div>
+<div style="font-size:14.5px;line-height:1.45;color:#d5d9cf">Нове укриття на території комплексу</div>
+</div>
+</div>
+
+<div style="border:1px solid rgba(236,233,222,.28);border-radius:16px;padding:14px 18px;display:flex;gap:14px;align-items:flex-start">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F0B98F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"></path></svg>
+<div style="min-width:0">
+<div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:18px;line-height:1.2;margin-bottom:3px;color:#F0B98F">прибирання</div>
+<div style="font-size:14.5px;line-height:1.45;color:#d5d9cf">Прибирання і свіжа постіль двічі на тиждень</div>
+</div>
+</div>
+
+<div style="border:1px solid rgba(236,233,222,.28);border-radius:16px;padding:14px 18px;display:flex;gap:14px;align-items:flex-start">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F0B98F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"></path></svg>
+<div style="min-width:0">
+<div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:18px;line-height:1.2;margin-bottom:3px;color:#F0B98F">40 хвилин до Києва</div>
+<div style="font-size:14.5px;line-height:1.45;color:#d5d9cf">Ліс, тиша і вихід до затоки Дніпра</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- houses -->
+<section style="max-width:1240px;margin:0 auto;padding:80px 20px 40px">
+<h2 style="margin:0 0 10px;font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;font-size:clamp(30px,3.6vw,44px);line-height:1.05">два формати будинків</h2>
+<p style="margin:0 0 34px;max-width:640px">В обох обладнана кухня і дві спальні. Можна з собакою.</p>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<article style="flex:1 1 440px;min-width:0;background:#F6F4EC;border-radius:24px;overflow:hidden">
+<img src="img/hutir-dining.jpg" alt="Вітальня в Hutir" style="width:100%;height:330px;object-fit:cover;display:block">
+<div style="padding:26px 28px 30px">
+<div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:32px;margin-bottom:6px">Hutir</div>
+<div style="font-weight:700;margin-bottom:10px;color:#C8623A">дачні таунхауси, до 4 гостей</div>
+<p style="margin:0 0 18px">Хочеться тераси з мангалом і вогнища ввечері - вам у Hutir. Затишні теплі інтер'єри, дерево і ліс за вікном.</p>
+<a href="#form" style="display:inline-block;background:#335446;color:#ECE9DE;text-decoration:none;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:1px;font-size:15px;padding:12px 24px;border-radius:34px">хочу в Hutir</a>
+</div>
+</article>
+<article style="flex:1 1 440px;min-width:0;background:#F6F4EC;border-radius:24px;overflow:hidden">
+<img src="img/fh-living.jpg" alt="Вітальня з каміном у family house" style="width:100%;height:330px;object-fit:cover;display:block">
+<div style="padding:26px 28px 30px">
+<div style="font-family:Oswald,sans-serif;text-transform:uppercase;font-size:32px;margin-bottom:6px">family house</div>
+<div style="font-weight:700;margin-bottom:10px;color:#C8623A">будинок сімейного типу, до 4 гостей</div>
+<p style="margin:0 0 18px">Хочеться усамітнення і каміна у вітальні - бронюйте family house. Панорамні вікна на сосни і простір для всієї родини.</p>
+<a href="#form" style="display:inline-block;background:#335446;color:#ECE9DE;text-decoration:none;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:1px;font-size:15px;padding:12px 24px;border-radius:34px">хочу family house</a>
+</div>
+</article>
+</div>
+</section>
+
+<!-- live & work -->
+<section style="max-width:1240px;margin:0 auto;padding:40px 20px 80px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+<div style="flex:1 1 420px;min-width:0">
+<h2 style="margin:0 0 18px;font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;font-size:clamp(30px,3.6vw,44px);line-height:1.05">хай єдиним графіком цієї зими буде робочий</h2>
+<p style="margin:0 0 22px">Переїжджайте з родиною чи перевезіть команду: живіть у будинку і працюйте з видом на ліс. А після роботи - все, заради чого їдуть у SHELEST.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+
+<span style="border:1px solid #b9b39f;border-radius:34px;padding:8px 16px;font-size:15px">коворкінг-зона</span>
+
+<span style="border:1px solid #b9b39f;border-radius:34px;padding:8px 16px;font-size:15px">ресторан</span>
+
+<span style="border:1px solid #b9b39f;border-radius:34px;padding:8px 16px;font-size:15px">лазня та чан</span>
+
+<span style="border:1px solid #b9b39f;border-radius:34px;padding:8px 16px;font-size:15px">масаж і спа</span>
+
+<span style="border:1px solid #b9b39f;border-radius:34px;padding:8px 16px;font-size:15px">дитяча кімната</span>
+
+<span style="border:1px solid #b9b39f;border-radius:34px;padding:8px 16px;font-size:15px">послуга няні</span>
+
+<span style="border:1px solid #b9b39f;border-radius:34px;padding:8px 16px;font-size:15px">зона для воркауту</span>
+
+<span style="border:1px solid #b9b39f;border-radius:34px;padding:8px 16px;font-size:15px">можна з собакою</span>
+
+</div>
+</div>
+<div style="flex:1 1 520px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">
+<img src="img/territory.jpg" alt="Будинки серед сосен" style="width:100%;height:614px;object-fit:cover;object-position:35% 50%;border-radius:20px;grid-row:span 2">
+<img src="img/bedroom.jpg" alt="Спальня" style="width:100%;height:300px;object-fit:cover;border-radius:20px">
+<img src="img/fire.jpg" alt="Вогнище біля будинку ввечері" style="width:100%;height:300px;object-fit:cover;border-radius:20px">
+</div>
+</section>
+
+<!-- steps -->
+<section style="background:#E1DCCB">
+<div style="max-width:1240px;margin:0 auto;padding:64px 20px">
+<h2 style="margin:0 0 30px;font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;font-size:clamp(30px,3.6vw,44px);line-height:1.05">як забронювати</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px">
+
+<div style="background:#F6F4EC;border-radius:20px;padding:24px">
+<div style="width:44px;height:44px;border-radius:50%;background:#335446;color:#ECE9DE;font-family:Oswald,sans-serif;font-size:20px;display:flex;align-items:center;justify-content:center;margin-bottom:14px">1</div>
+<div style="font-weight:700;margin-bottom:6px">Залиште заявку</div>
+<div style="font-size:15px;color:#55695f">Лише ім'я і телефон, це займе пів хвилини</div>
+</div>
+
+<div style="background:#F6F4EC;border-radius:20px;padding:24px">
+<div style="width:44px;height:44px;border-radius:50%;background:#335446;color:#ECE9DE;font-family:Oswald,sans-serif;font-size:20px;display:flex;align-items:center;justify-content:center;margin-bottom:14px">2</div>
+<div style="font-weight:700;margin-bottom:6px">Менеджер звʼяжеться з вами</div>
+<div style="font-size:15px;color:#55695f">Розповість про тарифи, підбере будинок і термін проживання</div>
+</div>
+
+<div style="background:#F6F4EC;border-radius:20px;padding:24px">
+<div style="width:44px;height:44px;border-radius:50%;background:#335446;color:#ECE9DE;font-family:Oswald,sans-serif;font-size:20px;display:flex;align-items:center;justify-content:center;margin-bottom:14px">3</div>
+<div style="font-weight:700;margin-bottom:6px">Заселяйтесь</div>
+<div style="font-size:15px;color:#55695f">Привозьте речі, ноутбук і собаку - решта вже чекає на вас</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- final cta -->
+<section style="position:relative;overflow:hidden">
+<img src="img/terrace.jpg" alt="Тераса будинку" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+<div style="position:absolute;inset:0;background:rgba(25,42,34,.62)"></div>
+<div style="position:relative;max-width:1240px;margin:0 auto;padding:96px 20px;text-align:center;color:#F4F1E6">
+<h2 style="margin:0 0 14px;font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;font-size:clamp(32px,4.2vw,54px);line-height:1.05">кількість будинків обмежена</h2>
+<p style="margin:0 auto 28px;max-width:560px;font-size:18px">Знижка 20% діє на раннє бронювання. Залиште заявку, поки є вільні будинки на ваші дати.</p>
+<a href="#form" class="lead-btn" style="display:inline-block;background:#C8623A;color:#fff;text-decoration:none;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:1px;font-size:18px;padding:17px 36px;border-radius:34px">залишити заявку</a>
+</div>
+</section>
+
+<!-- footer -->
+<footer style="background:#335446;color:#d5d9cf;font-size:15px">
+<div style="max-width:1240px;margin:0 auto;padding:36px 20px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between">
+<div style="font-family:Oswald,sans-serif;font-size:24px;letter-spacing:3px;color:#ECE9DE">SHELEST</div>
+<div style="max-width:420px">Київська обл., Вишгородський р-н, СТ "Маяк+", вул. Приморська, 1</div>
+<div><a href="tel:+380739344250" style="color:#ECE9DE">+38 (073) 934 42 50</a><br><a href="https://t.me/Shelest_Service_bot" style="color:#ECE9DE">Telegram</a></div>
+</div>
+</footer>
+</div>
+
+<script>
+{
+const f=document.getElementById('lead');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const d=Object.fromEntries(new FormData(f));
+  if((d.phone||'').replace(/\D/g,'').length<9){f.phone.focus();return}
+  // TODO: відправка заявки (вебхук / CRM) і подія Lead для пікселя
+  document.getElementById('formbox').hidden=true;
+  document.getElementById('thanks').hidden=false;
+});
+}
+</script>
+</body>
+</html>
